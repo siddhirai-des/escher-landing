@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download · Escher</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Instrument Sans', system-ui, sans-serif; color: #1d1c1b; background: #fbf9f9; -webkit-font-smoothing: antialiased; }
+    .display { letter-spacing: -0.02em; }
+  </style>
+</head>
+<body>
+  <div class="min-h-screen flex flex-col">
+    <header class="px-6 lg:px-12 py-6">
+      <a href="/" class="inline-flex items-center" aria-label="Escher home">
+        <img src="assets/logo.svg?v=2" alt="Escher" class="h-6 w-auto" style="filter: brightness(0)" />
+      </a>
+    </header>
+
+    <main class="flex-1 grid place-items-center px-6 py-24">
+      <div class="max-w-2xl text-center">
+        <p class="font-mono text-sm text-[#999] mb-6">DOWNLOAD</p>
+        <h1 class="display text-[40px] sm:text-[56px] leading-[1.05] font-normal mb-6">Almost ready for you.</h1>
+        <p class="text-lg text-[#7b7b7b] mb-10">The MacOS download lands soon. We'll let you know the moment it's available — Apple Silicon and Intel both supported.</p>
+        <a href="/" class="inline-flex items-center gap-2 bg-[#1d1c1b] text-white h-12 px-6 rounded-lg font-medium transition-all duration-200 ease-out hover:-translate-y-0.5 hover:shadow-lg hover:shadow-black/20 active:translate-y-0">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 19l-7-7 7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back to home
+        </a>
+      </div>
+    </main>
+
+    <footer class="px-6 lg:px-12 py-10 text-sm text-[#656565] flex flex-col sm:flex-row items-center justify-between gap-3">
+      <img src="assets/logo.svg?v=2" alt="Escher" class="h-5 w-auto" style="filter: brightness(0); opacity: 0.7;" />
+      <p>© 2026 Escher. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
