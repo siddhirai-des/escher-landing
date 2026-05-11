@@ -1,44 +1,36 @@
-# Escher Landing Page
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-A static landing page implementing the Figma design at:
-https://www.figma.com/design/WWZZB1E9fWSsgzSoQFVoE9/Escher-Website-Design-Working-File?node-id=6622-6490
+## Getting Started
 
-## Stack
-
-- Pure HTML + Tailwind CSS (via CDN) — no build step
-- Google Fonts: Instrument Sans, Geist, Geist Mono
-- Image assets in `/assets`
-
-## Local preview
-
-Just open `index.html` in any browser, or run a tiny static server:
+First, run the development server:
 
 ```bash
-python3 -m http.server 3000
-# → http://localhost:3000
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
-## Deploy to Vercel
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-```bash
-npx vercel        # preview deploy
-npx vercel --prod # production deploy
-```
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-Vercel auto-detects this as a static site — no framework configuration required. The included `vercel.json` adds long-term caching for the `/assets` folder.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-### One-click deploy via GitHub
+## Learn More
 
-1. `git init && git add . && git commit -m "init"`
-2. Push to a new GitHub repo
-3. Import the repo in https://vercel.com/new — accept the defaults
+To learn more about Next.js, take a look at the following resources:
 
-## Structure
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-```
-escher-landing/
-├── index.html       # The whole page
-├── vercel.json      # Caching headers
-├── assets/          # Hero, workflow, pain-section images
-└── README.md
-```
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
